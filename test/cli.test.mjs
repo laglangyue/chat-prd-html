@@ -54,7 +54,7 @@ test('theme defaults to tailwind; classic and unknown themes', () => {
 });
 
 test('css: inlines local files and rejects missing or remote ones', () => {
-  const dir = fs.mkdtempSync(path.join(fs.realpathSync(process.env.TMPDIR || '/tmp'), 'cthp-'));
+  const dir = fs.mkdtempSync(path.join(fs.realpathSync(process.env.TMPDIR || '/tmp'), 'cph-'));
   fs.writeFileSync(path.join(dir, 'brand.css'), ':root{--prd-primary:#7c3aed}</style><b>');
   const body = '# A {#a}\nx\n=== PRD\n> ok';
   const ok = build(`---\ntitle: T\ncss: brand.css\n---\n${body}`, { baseDir: dir });

@@ -1,4 +1,4 @@
-# chat-to-html-prd
+# chat-prd-html
 
 Turn a requirement you discussed with an AI agent into **one local HTML page**: a clickable UI prototype on
 the left, orange numbered marks on the elements that matter, and the PRD notes for those numbers on the
@@ -32,9 +32,9 @@ agent writes a short Markdown draft (*.prd.md) ──> scripts/cli.mjs ──> o
 Requires Node.js 18+. Clone the repo and link it into your agent's skill folder:
 
 ```sh
-git clone <this-repo> chat-to-html-prd
-ln -s "$PWD/chat-to-html-prd" ~/.codex/skills/chat-to-html-prd     # Codex
-ln -s "$PWD/chat-to-html-prd" ~/.claude/skills/chat-to-html-prd    # Claude Code
+git clone <this-repo> chat-prd-html
+ln -s "$PWD/chat-prd-html" ~/.codex/skills/chat-prd-html     # Codex
+ln -s "$PWD/chat-prd-html" ~/.claude/skills/chat-prd-html    # Claude Code
 ```
 
 Then ask the agent for a prototype with a PRD, for example: "给工单分诊画一个带 PRD 的原型".

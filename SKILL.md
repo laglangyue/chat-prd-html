@@ -1,5 +1,5 @@
 ---
-name: chat-to-html-prd
+name: chat-prd-html
 description: >-
   Turns a product requirement discussed in chat into one local HTML page: a clickable UI prototype on
   the left with orange numbered marks, and the matching PRD notes on the right. The model writes a short
@@ -9,7 +9,7 @@ description: >-
   Skip for a PRD without screens (write Markdown) or for production UI code.
 ---
 
-# chat-to-html-prd
+# chat-prd-html
 
 You write only the draft. `scripts/cli.mjs` (in this skill's directory, Node.js 18+, no install) does
 layout, styling, navigation and checks. Do not hand-write HTML, CSS or JS.

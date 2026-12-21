@@ -1,10 +1,10 @@
 {
-  "name": "chat-to-html-prd",
+  "name": "chat-prd-html",
   "version": "0.1.0",
   "description": "Agent skill + zero-dependency CLI: a Markdown draft becomes one HTML page with a clickable prototype, numbered marks and PRD notes.",
   "type": "module",
   "bin": {
-    "chat-to-html-prd": "scripts/cli.mjs"
+    "chat-prd-html": "scripts/cli.mjs"
   },
   "files": [
     "SKILL.md",

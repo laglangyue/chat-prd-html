@@ -6,7 +6,7 @@ import { spawn, spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 
 export const VERSION = '0.1.0';
-const NAME = 'chat-to-html-prd';
+const NAME = 'chat-prd-html';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const STEP_STATES = new Set(['done', 'run', 'stop', 'wait', 'human']);
 const RESERVED_TARGETS = new Set(['close', 'back']);
