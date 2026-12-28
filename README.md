@@ -7,7 +7,8 @@ Turn a requirement you discussed with an AI agent into **one offline HTML page**
 - **Left:** a clickable UI prototype (pages, dialogs, drawers) with orange numbered marks on the elements that matter.
 - **Right:** the PRD notes for those numbers, plus open questions.
 
-It ships as an agent skill (Claude Code, Codex and other `SKILL.md` hosts) and a zero-dependency Node.js CLI.
+It ships as an agent skill (Claude Code, Codex, DeepSeek Harness and other `SKILL.md` hosts) and a
+zero-dependency Node.js CLI.
 
 ## Why
 
@@ -32,6 +33,13 @@ Requires Node.js 18+. Clone the repo and link it into your agent's skill folder:
 git clone https://github.com/laglangyue/chat-prd-html.git
 ln -s "$PWD/chat-prd-html" ~/.codex/skills/chat-prd-html     # Codex
 ln -s "$PWD/chat-prd-html" ~/.claude/skills/chat-prd-html    # Claude Code
+```
+
+For [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (`dsh`), clone it straight into the
+user skill folder:
+
+```sh
+git clone https://github.com/laglangyue/chat-prd-html.git ~/.dsh/skills/chat-prd-html
 ```
 
 Then ask the agent, for example: *"Draw a prototype with a PRD for ticket triage"*. The agent agrees on the

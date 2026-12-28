@@ -7,7 +7,8 @@
 - **左边**：可点击的 UI 原型（页面、弹窗、抽屉），关键元素上有橙色编号。
 - **右边**：与编号一一对应的 PRD 说明，以及待确认问题。
 
-它既是一个 Agent 技能（支持 Claude Code、Codex 等读取 `SKILL.md` 的工具），也是一个零依赖的 Node.js 命令行工具。
+它既是一个 Agent 技能（支持 Claude Code、Codex、DeepSeek Harness 等读取 `SKILL.md` 的工具），也是一个零依赖的
+Node.js 命令行工具。
 
 ## 为什么用它
 
@@ -32,6 +33,12 @@ Agent 写 *.prd.md ──> scripts/cli.mjs build ──> 一个 HTML 文件
 git clone https://github.com/laglangyue/chat-prd-html.git
 ln -s "$PWD/chat-prd-html" ~/.codex/skills/chat-prd-html     # Codex
 ln -s "$PWD/chat-prd-html" ~/.claude/skills/chat-prd-html    # Claude Code
+```
+
+[DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness)（`dsh`）用户直接克隆到用户技能目录：
+
+```sh
+git clone https://github.com/laglangyue/chat-prd-html.git ~/.dsh/skills/chat-prd-html
 ```
 
 然后直接对 Agent 说，例如：“给工单分诊画一个带 PRD 的原型”。Agent 会先和你确认要哪些页面，再写草稿、
